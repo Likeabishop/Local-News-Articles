@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "halogen-obelisk-455012-j2",
+  "private_key_id": "99799b65077c55d31c632dc3d4af5fac6b6127b4",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCT5Lqgwf7TrOsG\nqnDWfR1ERFEpU4YPgfHu8jJmxtSKb6Gy5NisqBV3z5zEFXMIz/fCxee3Xtao801B\nkmrTu4IxoOtl9mIPBakOU3cwfqMo7iN1JBFB1mLBExJZRNlw21W+CwAedUwXouP7\nTN4H6n0iFHtEsh7O3s/ZlkG0I1a1Nm1ROhw4k0gDjqH7wHq6tvR6R2IOiSZCoioQ\ndvfn/X1Ynh9CDzw+K9qqVxReKo6EfYcvds0GyS5oYCwyYVgrFr/y1lTRnmEspABf\ndfmyrxcqxGcGA5/KMgPDnyRvtP4G6nquWiimqISSXw4V6vF0xQdsoKtpZuQU6zXK\ny+iSN5c7AgMBAAECggEAAecAS48TQw/HWieZGfk0BivGy3xKjiqCvSsaYN4P39P9\nxXpSGy5yUD84agFIoIVkT3oSN/adVkEC7mP+wch4rUC/pmkb68uL2CZUsyf920ns\n5NXY7vrd/FPNeZ58GYqIuNAVaU7i8q7itdnQRVPL1kNjLogIA2s0Sz02jSWjOON8\nVOV3uBfwCATrdOETsjdHxW+DDMOIng07MBV0ZTXXdTTcP5EnTB0A5AS3uP6jj+AM\nQ7C/adTdlkcdYP+dqIXcv2KAsIB3jF0eauEyQ1/fgsiKak9H1WFrMMcG4fxnjfPY\nBdjHtA6PI0f6ivYOqeQFsXMMTtEhmRZdfXsjfSJLyQKBgQDFNb8OPSZkZkDPTQW8\n4z5bodRhxnpFAUz2cKm60i5TGHxePZezg7VgdIpJBdilUfIiFFGESLueOdlqNXOb\nPEXe2O2vJbCRBryaBc5fn/lDFyXhoVLpcKPVG1oa/5//T55uMWHvZduuW/bHtAAS\n0LIA5lSEee5gqA3HJ3ryKO2LtQKBgQC/+1oSEC39cK2j+i7gEXsHxiSBQrfplJYd\nqe5/Y3qKMqxlexUvEAIq8Zds/RtiNWVklAFrL4solZBGqR2FA5yQjTrr0ddTY1kK\no96GKSQZHZ/6qICwE1RPZRdI5wlKhuQy2G+0mHuyH5ic8uSbPYbaWSDMyMU3vkL9\nG/0oIa/NLwKBgQCWDoZYxEjRPkj0M8w45MSPHr0mxMpGdW3lWuabQ9CB4/DGGKG0\ns3Qwd5y9YZhuesL+EW3RdTJle+kl+pQDu8IChhedHNWUFIcvv1k/w877sMJfQ8x9\n2fqfbheK0ZUhxKhtel/ltCCLNGi7nggsSOYY7ynCP7EVlOoe7riLSH8vvQKBgQCQ\nVfEJ05BAEw75UYccfwf4eEfJxtdujX+vHatpqujeLerfAQKUN3zpvGkUT9bepzZr\nv7qxUzVUdd3awhqnfmefZg7+bO1ujCrNjRYn15aEK3mzgiv+NQoWBvLSpKCfn3rB\nn2ecZ2fYK1kZ5qNo84EHeCroy6k6l5jVos1Z9rmtkQKBgQClsMPqABd+8jm+R8gs\nDSTomKzVB57rH9K3zfrjNFp6oVMkJezgG+HiHhMLjMrrSJZfxfcdtRq7qP+tUe+s\nIiwaUx9ujsEAzuAN85QACV5gE1T43iGM4jVmrWvuWeNpPRaXVt/Cr9+tJeWuXyDH\ngOzi4m+Yu3yKhRkzDgEkLqfGgQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "translate-service-account@halogen-obelisk-455012-j2.iam.gserviceaccount.com",
+  "client_id": "109660600134177227700",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/translate-service-account%40halogen-obelisk-455012-j2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
