@@ -10,9 +10,12 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
+import environ
 from pathlib import Path
 from datetime import timedelta
 from django.conf import settings
+
+env = environ.Env()
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -22,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-4^i^@r5o9o5l!*%l8!tzo5qzt$##ji05i%dor7lo64$529k2b5'
+SECRET_KEY = env("MY_SECRET")
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -125,17 +128,10 @@ import os
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
-
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-gki!_y+4a404w*i5*)(tj7i1n#ycsxnl7qt$im+962^8k!h6cy'
-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['192.168.1.99', 'localhost', '127.0.0.1', '0.0.0.0']
+ALLOWED_HOSTS = [env("ALLOWED_HOST"), 'localhost', '127.0.0.1', '0.0.0.0']
 SECURE_SSL_REDIRECT = False
 CSRF_COOKIE_SECURE = True
 SESSION_COOKIE_SECURE = True
@@ -202,9 +198,6 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "https://localhost:5173",
-    "https://127.0.0.1:5173",
-    "https://192.168.1.99",
-    "http://192.168.1.99:5173",
 ]
 
 
@@ -213,8 +206,6 @@ CSRF_TRUSTED_ORIGINS = [
     "http://127.0.0.1:5173",
     "https://localhost:5173",
     "https://127.0.0.1:5173",
-    "https://192.168.1.99:5173",
-    "http://192.168.1.99:5173",
 ]
 
 
@@ -271,27 +262,13 @@ CHANNEL_LAYERS = {
 # Database
 # https://docs.djangoproject.com/en/5.1/ref/settings/#databases
 
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.mysql',
-#         'NAME': 'news_updates_db',  # Replace with your actual database name
-#         'USER': 'root',  # Replace with your MySQL username
-#         'PASSWORD': 'root',  # Replace with your MySQL password
-#         'HOST': '10.2.40.49',  # Or 'localhost'
-#         'PORT': '3306',  # Default MySQL port
-#         'OPTIONS': {
-#             'init_command': "SET SESSION sql_mode='STRICT_TRANS_TABLES'",
-#         }
-#     }
-#}
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'news_updates_db',  # Replace with your actual database name
-        'USER': 'admin',  # Replace with your MySQL username
-        'PASSWORD': 'securePassword#123',  # Replace with your MySQL password
-        'HOST': 'news-articles-db.c7gmq0s4emoh.eu-north-1.rds.amazonaws.com',  # Or 'localhost'
+        'NAME': env("DB_NAME"),  # Replace with your actual database name
+        'USER': env("DB_USER"),  # Replace with your MySQL username
+        'PASSWORD': env("DB_PASSWORD"),  # Replace with your MySQL password
+        'HOST': env("LIVE_DB_HOST"),  # Or 'localhost'
         'PORT': '3306',  # Default MySQL port
         'OPTIONS': {
             'init_command': "SET SESSION sql_mode='STRICT_TRANS_TABLES'",
@@ -371,8 +348,8 @@ REST_FRAMEWORK = {
     'DEFAULT_FILTER_BACKENDS': ['django_filters.rest_framework.DjangoFilterBackend'],
 }
 
-GOOGLE_TRANSLATE_API_KEY = 'AIzaSyAFPj6icMEYIvoadFqEQGN7LUFpD0wpXAk'
-GOOGLE_GEOCODE_API_KEY = 'AIzaSyAFPj6icMEYIvoadFqEQGN7LUFpD0wpXAk'
+GOOGLE_TRANSLATE_API_KEY = env("TRANSLATE_KEY")
+GOOGLE_GEOCODE_API_KEY = env("GEO_KEY")
 
 # Email Configuration
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'  # For production
@@ -382,9 +359,9 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'  # For production
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = 'cameinapril04@gmail.com'
-EMAIL_HOST_PASSWORD = 'gpls vxvm nkod jmoc'  # Use app password for Gmail
-DEFAULT_FROM_EMAIL = 'cameinapril04@gmail.com'
+EMAIL_HOST_USER = env("DEF_EMAIL")
+EMAIL_HOST_PASSWORD = env("EMAIL_PASSWORD")  # Use app password for Gmail
+DEFAULT_FROM_EMAIL = env("DEF_EMAIL")
 STATIC_URL = 'static/'
 
 # Default primary key field type
